@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says:All private-sector employees under 35
+- What the portal says (section §_):People under 30 in apprenticeship or vocational training s2
+- How I found out:the ai claims All private-sector employees under 35 but the Official information says People under 30 in apprenticeship or vocational training
+
+MISTAKE 2
+- What the AI says:At least 2 children
+- What the portal says (section §_):At least 3 children, with the youngest under 2 or expected s3
+- How I found out:I found a difference between the official portal and the AI's answer regarding the number of children.
+
+MISTAKE 3
+- What the AI says:25% tax credit, capped at €2,000
+- What the portal says (section §_):No such benefit exists in the official portal s7
+- How I found out:The AI gave me information that does not exist in the official portal.
